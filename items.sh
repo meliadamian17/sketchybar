@@ -63,7 +63,7 @@ sb_date() {
 sb_battery() {
   sketchybar \
     --add item battery "$1" \
-    --subscribe battery system_woke power_source_change mouse.entered mouse.exited.global \
+    --subscribe battery system_woke power_source_change mouse.entered mouse.exited mouse.exited.global \
     --set battery \
       script="$PLUGIN_DIR/battery.sh" \
       update_freq=120 \
@@ -78,7 +78,7 @@ sb_battery() {
 sb_volume() {
   sketchybar \
     --add item volume "$1" \
-    --subscribe volume volume_change mouse.entered mouse.exited.global \
+    --subscribe volume volume_change mouse.entered mouse.exited mouse.exited.global \
     --set volume \
       script="$PLUGIN_DIR/volume_popup.sh" \
       label.color="$OX_FG" \
@@ -92,7 +92,7 @@ sb_volume() {
 sb_cpu() {
   sketchybar \
     --add item cpu "$1" \
-    --subscribe cpu system_woke mouse.entered mouse.exited.global \
+    --subscribe cpu system_woke mouse.entered mouse.exited mouse.exited.global \
     --set cpu \
       script="$PLUGIN_DIR/cpu.sh" \
       update_freq=5 \
@@ -115,7 +115,7 @@ sb_cpu() {
 sb_ram() {
   sketchybar \
     --add item ram "$1" \
-    --subscribe ram system_woke mouse.entered mouse.exited.global \
+    --subscribe ram system_woke mouse.entered mouse.exited mouse.exited.global \
     --set ram \
       script="$PLUGIN_DIR/ram.sh" \
       update_freq=5 \
