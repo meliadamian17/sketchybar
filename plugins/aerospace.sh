@@ -4,15 +4,12 @@ source "$HOME/.config/sketchybar/globals.sh"
 sid="$1"
 
 # --- label mapping (first 3 spaces use icons; others use the number) ---
-case "$sid" in
-  1) LABEL="󰍹" ;;
-  2) LABEL="" ;;
-  3) LABEL="" ;; 
-  4) LABEL="󰽺" ;;
-  *) LABEL="$sid" ;;
-esac
+LABEL="$sid"
 
 # --- workspace state ---
+# Get the currently focused workspace
+FOCUSED_WORKSPACE=$(aerospace list-workspaces --focused 2>/dev/null)
+
 # Count windows in this workspace
 win_count=$(aerospace list-windows --workspace "$sid" 2>/dev/null | wc -l | tr -d ' ')
 
